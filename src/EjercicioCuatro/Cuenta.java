@@ -1,6 +1,6 @@
 package EjercicioCuatro;
 
-public class Cuenta {
+public abstract class Cuenta {
 
     // Atributos
     protected double saldo;
@@ -20,26 +20,7 @@ public class Cuenta {
     }
 
     // Métodos
-    public double depositar(double monto) {
-        if (monto > 0) {
-            saldo += monto;
-            System.out.println("Depósito realizado. Saldo actual: $" + saldo);
-        } else {
-            System.out.println("El monto a depositar debe ser mayor a 0.");
-        }
-        return saldo;
-    }
+    public abstract double depositar(double monto);
 
-    public double retirar(double monto) {
-        if (monto > saldo) {
-            System.out.println("Fondos insuficientes.");
-            return saldo;
-        }
-        if (monto <= 0) {
-            System.out.println("El monto a retirar debe ser mayor a 0.");
-            return saldo;
-        }
-        saldo -= monto;
-        return saldo;
-    }
+    public abstract double retirar(double monto);
 }

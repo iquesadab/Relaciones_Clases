@@ -29,12 +29,11 @@ public class Rectangulo extends Figura{
     public void setAltura(double altura) {
         this.altura = altura;
     }
+
     // Métodos
-    @Override // Sobrescribe el metodo de la clase Figura para calcular el área del rectángulo
     public double calcularArea(){
         return (base * altura);
     }
-    @Override // Sobrescribe el metodo de la clase Figura para calcular el perímetro del rectángulo
     public double calcularPerimetro(){
         return 2 * (base + altura);
     }

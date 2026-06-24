@@ -1,6 +1,6 @@
 package EjercicioUno;
 
-public class Animal {
+public abstract class Animal {
 
     // Atributos
     protected String nombre;
@@ -51,7 +51,5 @@ public class Animal {
     }
 
     // Métodos
-    public void hacerSonido(){
-        System.out.println("Cada animal tienen un sonido en particular");
-    }
+    public abstract void hacerSonido();
 }

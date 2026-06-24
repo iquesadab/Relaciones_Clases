@@ -1,13 +1,9 @@
 package EjercicioDos;
 
-public class Figura {
+public abstract class Figura {
 
     // Métodos
-    public double calcularArea(){
-        return 0;
-    }
+    public abstract double calcularArea();
 
-    public double calcularPerimetro(){
-        return 0;
-    }
+    public abstract double calcularPerimetro();
 }
